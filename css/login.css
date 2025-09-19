@@ -1,0 +1,27 @@
+body{
+    background: grey;
+    padding-top: 25vh;
+}
+
+form{
+    background: #fff;
+}
+
+.form-container{
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0px 0px 3px 0px;
+}
+.bg{
+    width: 80px;
+    height: 80px;
+    position: absolute;
+    top: -55px;
+    left: 40%;
+}
+
+
+
+
+
+

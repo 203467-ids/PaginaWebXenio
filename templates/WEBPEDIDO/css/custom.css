@@ -1,0 +1,366 @@
+.toggle_hidden{
+	display: none;
+}
+.jconfirm.jconfirm-white .jconfirm-box, .jconfirm.jconfirm-light .jconfirm-box{
+	width: 300px;
+}
+.font_select{
+	font-weight: bold !important;
+	color: #333333 !important;
+	font-size: 13px !important;
+}
+/*.logo_color{
+	background-color: #000 !important;
+}*/
+
+.select2 .select2-container .select2-container--default .select2-container--focus {
+	border: 1px transparent solid;
+	background-clip: padding-box;
+	border-radius: 5px;
+	display: block;
+	-webkit-box-sizing: border-box;
+	box-sizing: border-box;
+	width: 100%;
+	padding: 0.92857em 0.78571em;
+	word-break: normal;
+	line-height: inherit;
+}
+
+
+.select2-container--default .select2-selection--single{
+	height:45px !important;
+	border: 0.5px solid #cfcfcf;
+	padding-top: 8px;
+}
+
+.select2-container--default .select2-selection__arrow{
+	padding-top: 10px;
+}
+
+
+
+
+/*Estilo openpay*/
+
+.bkng-tb-cntnt {
+    float: left;
+    width: 800px;
+}
+.bkng-tb-cntnt a.button {
+    color: #fff;
+    float: right;
+    font-size: 18px;
+    padding: 5px 20px;
+    width: auto;
+}
+.bkng-tb-cntnt a.button.o {
+    background: none repeat scroll 0 0 rgba(0, 0, 0, 0);
+    color: #e51f04;
+    border: 1px solid #e51f04;
+}
+.bkng-tb-cntnt a.button i {
+    color: #fff;
+}
+.bkng-tb-cntnt a.button.o i {
+    color: #e51f04;
+}
+.bkng-tb-cntnt a.button.right i {
+    float: right;
+    margin: 2px 0 0 10px;
+}
+.bkng-tb-cntnt a.button.left {
+    float: left;
+}
+.bkng-tb-cntnt a.button.disabled.o {
+    border-color: #ccc;
+    color: #ccc;
+}
+.bkng-tb-cntnt a.button.disabled.o i {
+    color: #ccc;
+}
+.pymnts {
+    float: left;
+    width: 800px;
+}
+.pymnts * {
+    float: left;
+}
+
+.sctn-row {
+    margin-bottom: 35px;
+    width: 800px;
+}
+.sctn-col {
+    width: 375px;
+}
+.sctn-col.l {
+    width: 425px;
+}
+.sctn-col input {
+    border: 1px solid #ccc;
+    font-size: 18px;
+    line-height: 24px;
+    padding: 10px 12px;
+    width: 333px;
+}
+.sctn-col label {
+    font-size: 24px;
+    line-height: 24px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+.sctn-col.x3 {
+    width: 300px;
+}
+.sctn-col.x3.last {
+    width: 200px;
+}
+.sctn-col.x3 input {
+    width: 210px;
+}
+.sctn-col.x3 a {
+    float: right;
+}
+.pymnts-sctn {
+    width: 800px;
+}
+.pymnt-itm {
+    margin: 0 0 3px;
+    width: 800px;
+}
+.pymnt-itm h2 {
+    background-color: #e9e9e9;
+    font-size: 24px;
+    line-height: 24px;
+    margin: 0;
+    padding: 28px 0 28px 20px;
+    width: 780px;
+}
+.pymnt-itm.active h2 {
+    background-color: #e51f04;
+    color: #fff;
+    cursor: default;
+}
+.pymnt-itm div.pymnt-cntnt {
+    display: none;
+}
+.pymnt-itm.active div.pymnt-cntnt {
+    background-color: #f7f7f7;
+    display: block;
+    padding: 0 0 30px;
+    width: 100%;
+}
+
+.pymnt-cntnt div.sctn-row {
+    margin: 20px 30px 0;
+    width: 740px;
+}
+.pymnt-cntnt div.sctn-row div.sctn-col {
+    width: 345px;
+}
+.pymnt-cntnt div.sctn-row div.sctn-col.l {
+    width: 395px;
+}
+.pymnt-cntnt div.sctn-row div.sctn-col input {
+    width: 303px;
+}
+.pymnt-cntnt div.sctn-row div.sctn-col.half {
+    width: 155px;
+}
+.pymnt-cntnt div.sctn-row div.sctn-col.half.l {
+    float: left;
+    width: 190px;
+}
+.pymnt-cntnt div.sctn-row div.sctn-col.half input {
+    width: 113px;
+}
+.pymnt-cntnt div.sctn-row div.sctn-col.cvv {
+    /*background-image: url("image/cvv.png");*/
+    background-position: 156px center;
+    background-repeat: no-repeat;
+    padding-bottom: 30px;
+}
+.pymnt-cntnt div.sctn-row div.sctn-col.cvv div.sctn-col.half input {
+    width: 110px;
+}
+.openpay {
+    float: right;
+    height: 60px;
+    margin: 10px 30px 0 0;
+    width: 435px;
+}
+.openpay div.logo {
+    /*background-image: url("./openpay.png");*/
+    background-position: left bottom;
+    background-repeat: no-repeat;
+    border-right: 1px solid #ccc;
+    font-size: 12px;
+    font-weight: 400;
+    height: 45px;
+    padding: 15px 20px 0 0;
+}
+.openpay div.shield {
+    /*background-image: url("./security.png");*/
+    background-position: left bottom;
+    background-repeat: no-repeat;
+    font-size: 12px;
+    font-weight: 400;
+    margin-left: 20px;
+    padding: 20px 0 0 40px;
+    width: 200px;
+}
+.card-expl {
+    float: left;
+    height: 80px;
+    margin: 20px 0;
+    width: 800px;
+}
+.card-expl div {
+    background-position: left 45px;
+    background-repeat: no-repeat;
+    height: 70px;
+    padding-top: 10px;
+}
+.card-expl div.debit {
+    /*background-image: url("./cards2.png");*/
+    margin-left: 20px;
+    width: 540px;
+}
+.card-expl div.credit {
+    /*background-image: url("./cards1.png");*/
+    border-right: 1px solid #ccc;
+    margin-left: 30px;
+    width: 209px;
+}
+.card-expl h4 {
+    font-weight: 400;
+    margin: 0;
+}
+
+/*formas de pago*/
+
+.field__input_twin {
+    border: 1px #d9d9d9 solid;
+    background-clip: padding-box;
+    border-radius: 5px;
+    display: inline-block;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    width: 47%;
+    padding: 0.92857em 0.78571em;
+    word-break: normal;
+    line-height: inherit;
+}
+
+.field--four{
+    width:25%;
+}
+
+.label_spacing{
+    /*padding: 1.5em 0.78571em !important;*/
+    padding: 1.5em 4.786em !important;
+    border: 1px transparent solid;
+    /*background-clip: padding-box;*/
+    background-image: url(../image/cvv-1.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    border-radius: 5px;
+    display: inline;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    width: 47%;
+
+    word-break: normal;
+    line-height: inherit;
+}
+
+.logo_servicio{
+
+    background-image: url(wdv2/templates/WEBPEDIDO/image/openpay.png);
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    border-right: 1px solid #ccc;
+    font-size: 12px;
+    font-weight: 400;
+    height: 45px;
+    padding: 15px 20px 0 0;
+    display: block;
+}
+
+.shield_servicio{
+    background-image: url(wdv2/templates/WEBPEDIDO/image/security.png);
+    background-repeat: no-repeat;
+    background-position: left bottom;
+    font-size: 12px;
+    font-weight: 400;
+    margin-left: 20px;
+    padding: 20px 0 0 40px;
+    width: 200px;
+}
+
+.content_inpput{
+    display: inline-flex;
+}
+.top_card_info {
+
+    margin: 5px 0;
+}
+.top_card_info div {
+    background-position: center 45px;
+    background-repeat: no-repeat;
+    height: 70px;
+    padding-top: 10px;
+    text-align: center;
+}
+
+
+
+
+@media only screen and (max-width: 749px) {
+    .field--four{
+        width:50% !important;
+    }
+    .field__input_twin, .label_spacing {
+        width: 100% !important;
+    }
+    .float_right{
+        margin-top: 15px;
+    }
+    .shield_servicio {
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: -1px;
+    }
+    .logo_servicio{
+        border-right: 0px solid #ccc;
+        background-position: bottom;
+        height: 45px;
+        padding: 15px 20px 0 0;
+        /*width: 145px;*/
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+    }
+}
+
+.text-center{
+    text-align: center !important;
+}
+
+.float_right{
+    float: inline-end;
+}
+.box_label{
+    display: block;
+    font-size: 24px;
+    line-height: 24px;
+    margin-bottom: 10px;
+    width: 100%;
+}
+
+.box_input{
+    /*width: 50%;*/
+    padding: 0.92857em 0.78571em !important;
+}
+

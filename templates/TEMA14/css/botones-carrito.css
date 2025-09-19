@@ -1,0 +1,70 @@
+/* Botones de carrito - Estilos para planes */
+.btn-compra {
+  display: inline-block !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  padding: 0 !important;
+  margin: 8px 0 !important;
+  background-color: transparent !important;
+  border: none !important;
+  text-decoration: none !important;
+}
+
+.btn-compra:hover .icono-compra {
+  color: #1bb4c1 !important;
+}
+
+.btn-compra:hover .comprar-texto {
+  color: #1bb4c1 !important;
+}
+
+.icono-compra {
+    color: #25C7D9 !important;
+    font-size: 1.8rem !important;
+    cursor: pointer !important;
+    transition: color 0.3s ease !important;
+    display: block !important;
+    margin-bottom: 4px !important;
+}
+
+.comprar-texto {
+    font-size: 0.9rem !important;
+    margin-top: 0.25rem !important;
+    color: #25C7D9 !important;
+    font-weight: 600 !important;
+    display: block !important;
+    line-height: 1 !important;
+    transition: color 0.3s ease !important;
+}
+
+.iva-texto {
+  font-size: 0.8rem !important;
+  color: #666 !important;
+  font-style: italic !important;
+  margin-top: 5px !important;
+}
+
+/* Estilos para botones de timbres (si se necesitan) */
+.btn-xenio-cart {
+  background-color: #25C7D9 !important;
+  color: white !important;
+  border: none !important;
+  border-radius: 0.375rem !important;
+  padding: 0.375rem 0.75rem !important;
+  font-size: 0.875rem !important;
+  line-height: 1.5 !important;
+  transition: all 0.15s ease-in-out !important;
+}
+
+.btn-xenio-cart:hover {
+  background-color: #1ab0c3 !important;
+  color: white !important;
+  border-color: #1ab0c3 !important;
+}
+
+.btn-xenio-cart:focus, .btn-xenio-cart:active {
+  background-color: #1ab0c3 !important;
+  color: white !important;
+  border-color: #1ab0c3 !important;
+  box-shadow: 0 0 0 0.25rem rgba(37, 199, 217, 0.25) !important;
+}

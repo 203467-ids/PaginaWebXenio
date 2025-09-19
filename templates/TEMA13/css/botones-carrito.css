@@ -1,0 +1,60 @@
+/* Botones de carrito - Estilos del TEMA10 - Version Nueva */
+.btn-xenio-cart {
+  background-color: #25C7D9 !important;
+  color: white !important;
+  border: none !important;
+  padding: 5px 15px !important;
+  border-radius: 4px !important;
+  font-size: 0.875rem !important;
+  font-weight: 500 !important;
+  transition: background-color 0.3s ease !important;
+}
+
+.btn-xenio-cart:hover {
+  background-color: #1ab0c3 !important;
+  color: white !important;
+}
+
+.btn-compra {
+  display: inline-block !important;
+  text-align: center !important;
+  cursor: pointer !important;
+  padding: 0 !important;
+  margin: 8px 0 !important;
+  background-color: transparent !important;
+  border: none !important;
+  text-decoration: none !important;
+}
+
+.btn-compra:hover .icono-compra {
+  color: #1bb4c1 !important;
+}
+
+.btn-compra:hover .comprar-texto {
+  color: #1bb4c1 !important;
+}
+
+.icono-compra {
+  color: #25C7D9 !important;
+  font-size: 1.8rem !important;
+  display: block !important;
+  margin-bottom: 4px !important;
+  transition: color 0.3s ease !important;
+}
+
+.comprar-texto {
+  font-size: 0.9rem !important;
+  color: #25C7D9 !important;
+  font-weight: 600 !important;
+  display: block !important;
+  line-height: 1 !important;
+  transition: color 0.3s ease !important;
+  margin-top: 0.25rem !important;
+}
+
+.iva-texto {
+  font-size: 0.8rem !important;
+  color: #666 !important;
+  font-style: italic !important;
+  margin-top: 5px !important;
+}

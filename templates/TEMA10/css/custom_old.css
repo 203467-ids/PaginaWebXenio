@@ -1,0 +1,36 @@
+/*custom.css*/
+/*
+.price.panel-red>.bs-example i {
+  color: blue;
+}*/
+.price.panel-red>.bs-example {
+	padding: 10px 20px;
+}
+
+
+.price.panel-red>.panel-body.plan-basico {
+	background: #46AA71!important;
+}
+
+.price.panel-red>.bs-example.plan-basico i {
+  color: #46AA71;
+}
+.panel.price .btn.plan-basico{
+  background: #46AA71;
+}
+
+
+
+.price.panel-red>.panel-body.plan-comercial {
+	background: #0571B2!important;
+}
+
+.price.panel-red>.bs-example.plan-comercial i {
+  color: #0571B2;
+}
+.panel.price .btn.plan-comercial{
+  background: #0571B2;
+}
+
+
+    

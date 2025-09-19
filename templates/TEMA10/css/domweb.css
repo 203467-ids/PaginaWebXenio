@@ -1,0 +1,53 @@
+.oculto{
+  display: none !important;
+}
+
+.bordeado{
+  border-style: solid;
+  border-color: #eee;
+  border-width: 3px;
+}
+
+.sombreado{
+  box-shadow: 4px 5px 7px rgba(0,0,0,0.3);
+}
+
+
+.validation{
+  color: #C14B4B;
+}
+
+
+
+
+/*ANIMACIÓN*/
+.animacion-zoom {
+/*--velocidad a la que se ejecuta la animacion--*/
+-moz-transition: all 0.8s;
+-webkit-transition: all 0.8s;
+transition: all 0.8s;
+
+}
+.animacion-zoom:hover {
+/*--cambia el valor scale para que el zoonm sea mas o menos pronunciado--*/
+-webkit-transform: scale(1.05);
+-moz-transform: scale(1.05);
+-o-transform: scale(1.05);
+-ms-transform: scale(1.05);
+transform: scale(1.05);
+z-index: 999;
+}
+
+
+.animacion-rotate {
+/*--velocidad a la que se ejecuta la animacion--*/
+-moz-transition: all 0.8s;
+-webkit-transition: all 0.8s;
+transition: all 0.8s;
+
+}
+.animacion-rotate:hover {
+  box-shadow: 0px 0px 15px #ed97cf !important;
+  -webkit-transform: rotate(5deg); 
+  transform: rotate(5deg);
+}
